@@ -1,0 +1,32 @@
+# Binarios y ejecutables
+*.o
+*.out
+*.exe
+proyecto_client
+proyecto_server
+servidor_udp
+cliente_udp
+medidor
+tarea
+automata
+server
+cliente
+benchmark
+servidor
+productor
+trabajador
+cliente_tiempo
+time_module
+
+# Archivos temporales y de reporte intermedio
+pdf_text.txt
+docx2_extracted.md
+docx_extracted.md
+build_informe.py
+replace_informe.py
+
+# Directorios de sistema
+.vscode/
+.idea/
+*.swp
+*.swo

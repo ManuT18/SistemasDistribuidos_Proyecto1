@@ -1,0 +1,147 @@
+Iniciando 3 servidores en puertos 8081, 8082 y 8083...
+./servidor_udp 8081 & \
+PID1=$!; \
+./servidor_udp 8082 & \
+PID2=$!; \
+./servidor_udp 8083 & \
+PID3=$!; \
+sleep 1; \
+echo "\n--- Ejecutando cliente contra los 3 servidores ---"; \
+echo "Servidor 1 (8081): Offset artificial = 5000 us (5 ms)"; \
+echo "Servidor 2 (8082): Offset artificial = -1500000 us (-1.5 s)"; \
+echo "Servidor 3 (8083): Offset artificial = 0 us (sincronizado)"; \
+./cliente_tiempo 127.0.0.1 8081 5000 127.0.0.1 8082 -1500000 127.0.0.1 8083 0; \
+echo "\nDeteniendo servidores..."; \
+kill $PID1 $PID2 $PID3
+
+--- Ejecutando cliente contra los 3 servidores ---
+Servidor 1 (8081): Offset artificial = 5000 us (5 ms)
+Servidor 2 (8082): Offset artificial = -1500000 us (-1.5 s)
+Servidor 3 (8083): Offset artificial = 0 us (sincronizado)
+Servidor UDP escuchando en el puerto 8081...
+[Servidor] Recibida orden para ejecutar modulo 'time_module' con argumentos: 5000
+[Servidor] Resultados enviados al cliente.
+[Servidor] Recibida orden para ejecutar modulo 'time_module' con argumentos: 5000
+[Servidor] Resultados enviados al cliente.
+[Servidor] Recibida orden para ejecutar modulo 'time_module' con argumentos: 5000
+[Servidor] Resultados enviados al cliente.
+[Servidor] Recibida orden para ejecutar modulo 'time_module' con argumentos: 5000
+[Servidor]Iniciando medicion de desviacion de relojes (Algoritmo de Cristian)...
+Realizando 10 iteraciones por servidor.
+
+--- Evaluando servidor en 127.0.0.1:8081 (Offset artificial: 5000 us) ---
+Iteracion 1: RTT = 19980 us | T_server = 1777848973363799 | Offset calculado = 14308 us
+
+Iteracion 2: RTT = 22696 us | T_server = 1777848973484105 | Offset calculado = 13196 us
+
+Iteracion 3: RTT = 6877 us | T_server = 1777848973593315 | Offset calculado = 7535 us
+
+Iteracion 4: RTT = 16328 us | T_server = 1777848973706412 | O Resultados enviados al cliente.
+[Servidor] Recibida orden para ejecutar modulo 'time_module' con argumentos: 5000
+[Servidor] Resultados enviados al cliente.
+[Servidor] Recibida orden para ejecutar modulo 'time_module' con argumentos: 5000
+[Servidor] Resultados enviados al cliente.
+[Servidor] Recibida orden para ejecutar modulo 'time_module' con argumentos: 5000
+[Servidor] Resultados enviados al cliente.
+[Servidor] Recibida orden para ejecutar modulo 'time_module' con argumentos: 5000
+[Servidor] Resultados ffset calculado = 8916 us
+
+Iteracion 5: RTT = 9179 us | T_server = 1777848973821116 | Offset calculado = 8390 us
+
+Iteracion 6: RTT = 7956 us | T_server = 1777848973929264 | Offset calculado = 7859 us
+
+Iteracion 7: RTT = 8886 us | T_server = 1777848974038453 | Offset calculado = 8525 us
+
+Iteracion 8: RTT = 9153 us | T_server = 1777848974147507 | Offset calculado = 8451 us
+
+Iteracion 9: RTT = 8409 us | T_server = 1777848974256370 | Offset calculado = 8260 us
+
+Iteracion 10: RTT = 6156 us | T_server = 177784897Servidor UDP escuchando en el puerto 8082...
+[Servidor] Recibida orden para ejecutar modulo 'time_module' con argumentos: -1500000
+[Servidor] Resultados enviados al cliente.
+[Servidor] Recibida orden para ejecutar modulo 'time_module' con argumentos: -1500000
+[Servidor] Resultados enviados al cliente.
+[Servidor] Recibida orden para ejecutar modulo 'time_module' con argumentos: -1500000
+[Servidor] Resultados enviados al cliente.
+[Servidor] Recibida orden para ejecutar modulo 'time_module' con argumentos: -154363244 | Offset calculado = 7658 us
+
+-> RESULTADO para 127.0.0.1:8081 : Offset promedio calculado = 9309 us
+
+
+
+--- Evaluando servidor en 127.0.0.1:8082 (Offset artificial: -1500000 us) ---
+Iteracion 1: RTT = 6998 us | T_server = 1777848972965214 | Offset calculado = -1497440 us
+
+Iteracion 2: RTT = 23261 us | T_server = 1777848973085087 | Offset calculado = -1492800 us
+
+Iteracion 3: RTT = 9618 us | T_server = 1777848973197811 | Offset calculado = -1496595 us
+
+Iteracion 4: RTT = 9697 us | T_server = 1777848900000
+[Servidor] Resultados enviados al cliente.
+[Servidor] Recibida orden para ejecutar modulo 'time_module' con argumentos: -1500000
+[Servidor] Resultados enviados al cliente.
+[Servidor] Recibida orden para ejecutar modulo 'time_module' con argumentos: -1500000
+[Servidor] Resultados enviados al cliente.
+[Servidor] Recibida orden para ejecutar modulo 'time_module' con argumentos: -1500000
+[Servidor] Resultados enviados al cliente.
+[Servidor] Recibida orden para ejecutar modulo 'time_module' con argumentos:73307986 | Offset calculado = -1496127 us
+
+Iteracion 5: RTT = 8586 us | T_server = 1777848973416975 | Offset calculado = -1496788 us
+
+Iteracion 6: RTT = 22306 us | T_server = 1777848973537641 | Offset calculado = -1491658 us
+
+Iteracion 7: RTT = 5431 us | T_server = 1777848973645263 | Offset calculado = -1498098 us
+
+Iteracion 8: RTT = 7214 us | T_server = 1777848973752917 | Offset calculado = -1497015 us
+
+Iteracion 9: RTT = 6379 us | T_server = 1777848973859060 | Offset calculado = -1497738 us
+
+Iteracion 10:Servidor UDP escuchando en el puerto 8083...
+[Servidor] Recibida orden para ejecutar modulo 'time_module' con argumentos: 0
+[Servidor] Resultados enviados al cliente.
+[Servidor] Recibida orden para ejecutar modulo 'time_module' con argumentos: 0
+[Servidor] Resultados enviados al cliente.
+[Servidor] Recibida orden para ejecutar modulo 'time_module' con argumentos: 0
+[Servidor] Resultados enviados al cliente.
+[Servidor] Recibida orden para ejecutar modulo 'time_module' con argumentos: 0
+[Servidor] Resultados  RTT = 5498 us | T_server = 1777848973965050 | Offset calculado = -1497756 us
+
+-> RESULTADO para 127.0.0.1:8082 : Offset promedio calculado = -1496201 us
+
+
+
+--- Evaluando servidor en 127.0.0.1:8083 (Offset artificial: 0 us) ---
+Iteracion 1: RTT = 16244 us | T_server = 1777848975578200 | Offset calculado = 4158 us
+
+Iteracion 2: RTT = 10399 us | T_server = 1777848975691466 | Offset calculado = 3981 us
+
+Iteracion 3: RTT = 17908 us | T_server = 1777848975806903 | Offset calculado = 5149 us
+
+Iteracion 4: RTT = 9enviados al cliente.
+[Servidor] Recibida orden para ejecutar modulo 'time_module' con argumentos: 0
+[Servidor] Resultados enviados al cliente.
+[Servidor] Recibida orden para ejecutar modulo 'time_module' con argumentos: 0
+[Servidor] Resultados enviados al cliente.
+[Servidor] Recibida orden para ejecutar modulo 'time_module' con argumentos: 0
+[Servidor] Resultados enviados al cliente.
+[Servidor] Recibida orden para ejecutar modulo 'time_module' con argumentos: 0
+[Servidor] Resultados enviados al cliente.
+[Se450 us | T_server = 1777848975918948 | Offset calculado = 3441 us
+
+Iteracion 5: RTT = 7660 us | T_server = 1777848976027979 | Offset calculado = 2800 us
+
+Iteracion 6: RTT = 9016 us | T_server = 1777848976137210 | Offset calculado = 3620 us
+
+Iteracion 7: RTT = 7179 us | T_server = 1777848976244664 | Offset calculado = 2895 us
+
+Iteracion 8: RTT = 17865 us | T_server = 1777848976361544 | Offset calculado = 7205 us
+
+Iteracion 9: RTT = 18631 us | T_server = 1777848976479287 | Offset calculado = 6502 us
+
+Iteracion 10: RTT = 16515 us | T_server = 1777848976593399 | Offset calculado = 2971 us
+
+-> RESULTADO para 127.0.0.1:8083 : Offset promedio calculado = 4272 us
+
+
+
+Deteniendo servidores...

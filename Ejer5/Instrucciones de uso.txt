@@ -1,0 +1,48 @@
+INSTRUCCIONES DE USO - Ejercicio 5 (Bolsa de Tareas)
+=====================================================
+
+ARCHIVOS INCLUIDOS:
+  - servidor.c     -> Broker central / cola de mensajes
+  - productor.c    -> Cliente que envia tareas
+  - trabajador.c   -> Cliente que toma y procesa tareas
+  - Makefile        -> Script de compilacion automatica
+
+COMPILAR:
+  1. Copiar los 4 archivos en un directorio de cada maquina Linux
+  2. Abrir una terminal en ese directorio
+  3. Ejecutar:
+       make
+
+  Esto compila los 3 ejecutables: "servidor", "productor" y "trabajador".
+
+  Para limpiar y recompilar desde cero:
+       make clean
+       make
+
+EJECUTAR:
+
+  Paso 1 - Iniciar el servidor (en una maquina, ej: pc01):
+       ./servidor 8080
+
+  Paso 2 - Iniciar el productor (en la misma u otra maquina):
+       ./productor 192.168.56.102 8080
+
+     Se abre un prompt donde se escriben tareas. Ejemplo:
+       > calcular factorial de 100
+       > ordenar lista de alumnos
+       > generar reporte mensual
+       > salir
+
+     Escribir "salir" para finalizar el envio.
+
+  Paso 3 - Iniciar el trabajador (en otra maquina, ej: pc02):
+       ./trabajador 192.168.56.102 8080
+
+     El trabajador toma tareas automaticamente, las procesa
+     y finaliza cuando no quedan tareas ni productores activos.
+
+NOTAS:
+  - Se pueden ejecutar multiples productores y trabajadores
+    simultaneamente conectados al mismo servidor.
+  - Para detener el servidor, presionar Ctrl+C.
+  - Reemplazar 192.168.56.102 por la IP real del servidor.

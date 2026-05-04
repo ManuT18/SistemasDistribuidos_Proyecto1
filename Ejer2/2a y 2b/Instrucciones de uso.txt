@@ -1,0 +1,35 @@
+INSTRUCCIONES DE USO - Ejercicio 2 (RPC)
+==========================================
+
+ARCHIVOS INCLUIDOS:
+  - proyecto.x          -> Definicion de la interfaz RPC
+  - proyecto_client.c   -> Cliente RPC
+  - proyecto_server.c   -> Servidor RPC
+  - Makefile             -> Script de compilacion automatica
+
+COMPILAR:
+  1. Copiar los 4 archivos en un directorio de la maquina Linux
+  2. Abrir una terminal en ese directorio
+  3. Ejecutar:
+       make
+
+  Esto genera automaticamente los stubs con rpcgen y compila
+  los ejecutables "proyecto_client" y "proyecto_server".
+
+  Para limpiar y recompilar desde cero:
+       make clean
+       make
+
+EJERCICIO 2a - RPC en la misma maquina:
+  Terminal 1:  ./proyecto_server
+  Terminal 2:  ./proyecto_client localhost
+
+EJERCICIO 2b - RPC entre maquinas distintas (misma arquitectura):
+  Maquina servidor (ej: pc01):  ./proyecto_server
+  Maquina cliente  (ej: pc02):  ./proyecto_client 192.168.56.102
+
+EJERCICIO 2c - RPC entre maquinas con diferente arquitectura:
+  Maquina servidor (Raspberry Pi ARM):  ./proyecto_server
+  Maquina cliente  (PC x86):            ./proyecto_client <IP_SERVIDOR>
+
+NOTA: Para detener el servidor, presionar Ctrl+C.

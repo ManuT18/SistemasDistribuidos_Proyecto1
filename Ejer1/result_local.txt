@@ -1,0 +1,86 @@
+[Cliente] Servidor respondio: [Hijo] Tarea finalizada con N=1000000. Resultado guardado.
+Comparativa (N=1000000):
+1. Fork + Exec: 5491 us
+2. System():    11669 us
+Diferencia:    6178 us (System es 2.13 veces mas lento)
+ | Tiempo: 26816 us
+[Cliente] Servidor respondio: [Hijo] Tarea finalizada con N=1000000. Resultado guardado.
+Comparativa (N=1000000):
+1. Fork + Exec: 6758 us
+2. System():    15090 us
+Diferencia:    8332 us (System es 2.23 veces mas lento)
+ | Tiempo: 34196 us
+[Cliente] Servidor respondio: [Hijo] Tarea finalizada con N=1000000. Resultado guardado.
+Comparativa (N=1000000):
+1. Fork + Exec: 36578 us
+2. System():    28777 us
+Diferencia:    -7801 us (System es 0.79 veces mas lento)
+ | Tiempo: 91963 us
+[Cliente] Servidor respondio: [Hijo] Tarea finalizada con N=1000000. Resultado guardado.
+Comparativa (N=1000000):
+1. Fork + Exec: 33770 us
+2. System():    28251 us
+Diferencia:    -5519 us (System es 0.84 veces mas lento)
+ | Tiempo: 81102 us
+====================================================
+AUTOMATIZACIÓN DE TESTEO (10 EJECUCIONES)
+Configuración: N = 1000000 | Escenario: REMOTO
+====================================================
+
+>>> EJECUCIÓN #1 <<<
+----------------------------------------------------
+>>> EJECUCIÓN #2 <<<
+----------------------------------------------------
+>>> EJECUCIÓN #3 <<<
+----------------------------------------------------
+>>> EJECUCIÓN #4 <<<
+----------------------------------------------------
+>>> EJECUCIÓN[Cliente] Servidor respondio: [Hijo] Tarea finalizada con N=1000000. Resultado guardado.
+Comparativa (N=1000000):
+1. Fork + Exec: 13830 us
+2. System():    23281 us
+Diferencia:    9451 us (System es 1.68 veces mas lento)
+ | Tiempo: 52517 us
+[Cliente] Servidor respondio: [Hijo] Tarea finalizada con N=1000000. Resultado guardado.
+Comparativa (N=1000000):
+1. Fork + Exec: 8135 us
+2. System():    8201 us
+Diferencia:    66 us (System es 1.01 veces mas lento)
+ | Tiempo: 24921 us
+[Cliente] Servidor respondio: [Hijo] Tarea finalizada con N=1000000. Resultado guardado.
+Comparativa (N=1000000):
+1. Fork + Exec: 6489 us
+2. System():    7070 us
+Diferencia:    581 us (System es 1.09 veces mas lento)
+ | Tiempo: 18866 us
+[Cliente] Servidor respondio: [Hijo] Tarea finalizada con N=1000000. Resultado guardado.
+Comparativa (N=1000000):
+1. Fork + Exec: 6024 us
+2. System():    7041 us
+Diferencia:    1017 us (System es 1.17 veces mas lento)
+ | Tiempo: 18601 us
+[Cliente] Servidor respondio: [Hijo] Tarea finalizada con N=1000000. Resultado guardado.
+Comparativa (N=1000000):
+1. Fork + Exec: 9740 us
+2. System():    8746 us
+Diferencia:    -994 us (System es 0.90 veces mas lento)
+ | Tiempo: 25454 us
+[Cliente] Servidor respondio: [Hijo] Tarea finalizada con N=1000000. Resultado guardado.
+Comparativa (N=1000000):
+1. Fork + Exec: 5546 us
+2. System():    6777 us
+Diferencia:    1231 us (System es 1.22 veces mas lento)
+ | Tiempo: 16789 us
+ #5 <<<
+----------------------------------------------------
+>>> EJECUCIÓN #6 <<<
+----------------------------------------------------
+>>> EJECUCIÓN #7 <<<
+----------------------------------------------------
+>>> EJECUCIÓN #8 <<<
+----------------------------------------------------
+>>> EJECUCIÓN #9 <<<
+----------------------------------------------------
+>>> EJECUCIÓN #10 <<<
+----------------------------------------------------
+Testeo de 10 ejecuciones finalizado.

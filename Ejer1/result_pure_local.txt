@@ -1,0 +1,76 @@
+[Hijo] Tarea finalizada con N=1000000. Resultado guardado.
+Comparativa (N=1000000):
+1. Fork + Exec: 6786 us
+2. System():    6808 us
+Diferencia:    22 us (System es 1.00 veces mas lento)
+[Hijo] Tarea finalizada con N=1000000. Resultado guardado.
+Comparativa (N=1000000):
+1. Fork + Exec: 6472 us
+2. System():    6236 us
+Diferencia:    -236 us (System es 0.96 veces mas lento)
+[Hijo] Tarea finalizada con N=1000000. Resultado guardado.
+Comparativa (N=1000000):
+1. Fork + Exec: 5466 us
+2. System():    5699 us
+Diferencia:    233 us (System es 1.04 veces mas lento)
+[Hijo] Tarea finalizada con N=1000000. Resultado guardado.
+Comparativa (N=1000000):
+1. Fork + Exec: 7720 us
+2. System():    6672 us
+Diferencia:    -1048 us (System es 0.86 veces mas lento)
+====================================================
+AUTOMATIZACIÓN DE TESTEO (10 EJECUCIONES)
+Configuración: N = 1000000 | Escenario: LOCAL
+====================================================
+
+>>> EJECUCIÓN #1 <<<
+----------------------------------------------------
+>>> EJECUCIÓN #2 <<<
+----------------------------------------------------
+>>> EJECUCIÓN #3 <<<
+----------------------------------------------------
+>>> EJECUCIÓN #4 <<<
+----------------------------------------------------
+>>> EJECUCIÓN [Hijo] Tarea finalizada con N=1000000. Resultado guardado.
+Comparativa (N=1000000):
+1. Fork + Exec: 6702 us
+2. System():    6855 us
+Diferencia:    153 us (System es 1.02 veces mas lento)
+[Hijo] Tarea finalizada con N=1000000. Resultado guardado.
+Comparativa (N=1000000):
+1. Fork + Exec: 6246 us
+2. System():    6508 us
+Diferencia:    262 us (System es 1.04 veces mas lento)
+[Hijo] Tarea finalizada con N=1000000. Resultado guardado.
+Comparativa (N=1000000):
+1. Fork + Exec: 6555 us
+2. System():    6541 us
+Diferencia:    -14 us (System es 1.00 veces mas lento)
+[Hijo] Tarea finalizada con N=1000000. Resultado guardado.
+Comparativa (N=1000000):
+1. Fork + Exec: 6174 us
+2. System():    8945 us
+Diferencia:    2771 us (System es 1.45 veces mas lento)
+[Hijo] Tarea finalizada con N=1000000. Resultado guardado.
+Comparativa (N=1000000):
+1. Fork + Exec: 5881 us
+2. System():    6445 us
+Diferencia:    564 us (System es 1.10 veces mas lento)
+[Hijo] Tarea finalizada con N=1000000. Resultado guardado.
+Comparativa (N=1000000):
+1. Fork + Exec: 6132 us
+2. System():    6444 us
+Diferencia:    312 us (System es 1.05 veces mas lento)
+#5 <<<
+----------------------------------------------------
+>>> EJECUCIÓN #6 <<<
+----------------------------------------------------
+>>> EJECUCIÓN #7 <<<
+----------------------------------------------------
+>>> EJECUCIÓN #8 <<<
+----------------------------------------------------
+>>> EJECUCIÓN #9 <<<
+----------------------------------------------------
+>>> EJECUCIÓN #10 <<<
+----------------------------------------------------
+Testeo de 10 ejecuciones finalizado.

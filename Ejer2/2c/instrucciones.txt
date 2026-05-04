@@ -1,0 +1,46 @@
+# Instrucciones de Uso
+
+Este directorio contiene el código base necesario para compilar y ejecutar el proyecto de RPC (Remote Procedure Call). 
+Los archivos generados automáticamente por `rpcgen` han sido eliminados para mantener el directorio limpio, pero se volverán a generar automáticamente al utilizar `make`.
+
+## Requisitos Previos
+- Necesitas tener instalados `make`, un compilador de C (como `gcc`), y las herramientas de RPC (por ejemplo, `rpcbind` y `libtirpc-dev` en sistemas basados en Debian/Ubuntu).
+
+## Comandos Disponibles (`Makefile`)
+
+1. **Compilar localmente**:
+   Ejecuta el siguiente comando para generar los archivos de rpcgen y compilar tanto el servidor como el cliente:
+   ```bash
+   make all
+   ```
+   Esto generará los ejecutables `proyecto_server` y `proyecto_client`.
+
+2. **Limpiar el proyecto**:
+   Para eliminar todos los archivos generados automáticamente (.o, código de rpcgen y ejecutables), ejecuta:
+   ```bash
+   make clean
+   ```
+
+3. **Desplegar en la Raspberry Pi**:
+   El proyecto incluye una regla para enviar automáticamente el código a una Raspberry Pi remota y compilarlo allí por SSH.
+   ```bash
+   make deploy
+   ```
+   *Nota:* Puedes usar simplemente `make` sin argumentos y por defecto ejecutará la compilación local y luego el despliegue (`make all deploy`). Asegúrate de revisar y editar las variables `IP`, `USER_RASP` y `REMOTE_DIR` dentro del archivo `Makefile` con tus datos correspondientes.
+
+## Ejecución del Programa
+
+Una vez compilados (ya sea localmente o en el servidor remoto):
+
+1. **Iniciar el servidor**:
+   ```bash
+   ./proyecto_server
+   ```
+   El servidor se quedará a la espera de peticiones.
+
+2. **Iniciar el cliente**:
+   En otra terminal (o desde otra máquina), ejecuta el cliente pasándole la IP o el hostname donde se está ejecutando el servidor:
+   ```bash
+   ./proyecto_client <IP_DEL_SERVIDOR>
+   ```
+   (Si lo ejecutas en la misma máquina, puedes usar `localhost` o `127.0.0.1`).

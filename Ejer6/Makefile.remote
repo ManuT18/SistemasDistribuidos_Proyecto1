@@ -1,0 +1,20 @@
+CC = gcc
+CFLAGS = -Wall -O2
+
+TARGETS = servidor_udp time_module cliente_tiempo
+
+all: $(TARGETS)
+
+servidor_udp: servidor_udp.c
+	$(CC) $(CFLAGS) -o servidor_udp servidor_udp.c
+
+time_module: time_module.c
+	$(CC) $(CFLAGS) -o time_module time_module.c
+
+cliente_tiempo: cliente_tiempo.c
+	$(CC) $(CFLAGS) -o cliente_tiempo cliente_tiempo.c
+
+clean:
+	rm -f $(TARGETS)
+
+.PHONY: all clean

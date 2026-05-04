@@ -1,0 +1,24 @@
+CC = gcc
+CFLAGS = -Wall -Wextra
+
+TARGETS = tarea medidor servidor_udp automata cliente_udp
+
+all: $(TARGETS)
+
+tarea: tarea.c
+	$(CC) $(CFLAGS) -o tarea tarea.c
+
+medidor: medidor.c
+	$(CC) $(CFLAGS) -o medidor medidor.c
+
+servidor_udp: servidor_udp.c
+	$(CC) $(CFLAGS) -o servidor_udp servidor_udp.c
+
+automata: automata.c
+	$(CC) $(CFLAGS) -o automata automata.c
+
+cliente_udp: cliente_udp.c
+	$(CC) $(CFLAGS) -o cliente_udp cliente_udp.c
+
+clean:
+	rm -f $(TARGETS) resultado.txt
